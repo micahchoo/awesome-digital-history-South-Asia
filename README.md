@@ -84,7 +84,7 @@ Sources:
 * [Digital Archive of Bengali Songs (EAP274)](https://eap.bl.uk/project/EAP274) - A British Library Endangered Archives project at Jadavpur University digitizing early Bengali popular songs (1902-1936) from 78rpm records, along with rare North Indian classical recordings.
 * [FID4SA-Repository - Bangladesh](https://fid4sa-repository.ub.uni-heidelberg.de/view/laender/L11/) - FID4SA-Repository is the full-text server of the Specialized Information Service South Asia – FID4SA and is provided by Heidelberg University Library.
 * [Muktijuddho e-Archive](https://liberationwarbangladesh.org/) - A volunteer-run digital library of books, documents, newspapers, photos and audio-video on the 1971 Liberation War and genocide.
-* [National Archives of Bangladesh](http://www.nanl.gov.bd/site/page/dd1d01e1-573f-4c02-aed8-cee58667f032/) - National Archives of Bangladesh.
+* [National Archives of Bangladesh](http://www.nanl.gov.bd/site/page/dd1d01e1-573f-4c02-aed8-cee58667f032/) - Website of the national archives in Dhaka, which hold government records and historical documents.
 * [The Daily Star](https://archive.thedailystar.net/) - Newspaper from 2003.
 * [The Travelling Archive](https://www.thetravellingarchive.org/) - A grassroots field-recording project documenting folk songs, stories, and oral traditions across Bangladesh, eastern India, and the Bengali diaspora, run by singer-researcher Moushumi Bhowmik since 2003.
 * [Bangladesh Feminist Archives](https://bdfeministarchives.org/) - A Dhaka-based digital platform preserving documents, images, videos, and a visual timeline of Bangladesh's intersectional feminist movements across generations, documenting women's activism from the liberation era to the present.
@@ -196,7 +196,7 @@ Sources:
 * [Music of Bhutan Research Centre](https://www.musicofbhutan.org/) - A charity founded in 2008 by musician Kheng Sonam Dorji to research, record and archive traditional Bhutanese music and dance.
 * [Oral Cultures of Bhutan](https://av.mandala.library.virginia.edu/subcollection/oral-cultures-bhutan) - An open-access archive of 2,324 audio-visual recordings documenting imperiled oral traditions of Bhutanese cultural heritage, including folk stories, songs, and recitations, created by the University of Virginia and the Loden Foundation.
 * [Pahar - Bhutan Historical Maps](https://pahar.in/bhutan-maps/) - A digital archive of historical maps of Bhutan including early 19th-century British survey maps such as Turner's 1800 survey and Pemberton's 1839 maps of the Bhutan-Tibet boundary and the Dooars region.
-* [The National Library of Bhutan](http://220.158.236.131/) - The National Library of Bhutan has the goal that all Bhutanese, wherever they are, will have access to both Bhutan's documentary heritage and to the information resources of the world.
+* [The National Library of Bhutan](http://220.158.236.131/) - Aims to ensure that all Bhutanese, wherever they are, have access to both Bhutan's documentary heritage and to the information resources of the world.
 * [USA Library of Congress - Bhutan](https://www.loc.gov/search/?q=bhutan&fa=access-restricted%3Afalse&st=list&c=150)
 
 ---

@@ -1,0 +1,65 @@
+name: Link check
+
+# Looks for dead links once a month and lists them in a single issue.
+# It never edits the list: decide per link whether to fix, archive or remove it.
+
+on:
+  schedule:
+    - cron: '23 4 3 * *'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  issues: write
+
+concurrency:
+  group: link-check
+
+jobs:
+  links:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Check links
+        id: lychee
+        uses: lycheeverse/lychee-action@e7477775783ea5526144ba13e8db5eec57747ce8 # v2.9.0
+        with:
+          args: --config .github/lychee.toml --no-progress README.md
+          output: links.md
+          fail: false
+
+      - name: Update the issue
+        env:
+          GH_TOKEN: ${{ github.token }}
+          GH_REPO: ${{ github.repository }}
+          EXIT_CODE: ${{ steps.lychee.outputs.exit_code }}
+          TITLE: Broken links in the list
+        run: |
+          issue=$(gh issue list --state open --author 'app/github-actions' --limit 100 \
+            --json number,title --jq "[.[] | select(.title == \"$TITLE\")][0].number // empty")
+
+          case "$EXIT_CODE" in
+            0)
+              if [ -n "$issue" ]; then
+                gh issue close "$issue" --comment "The latest check found no broken links."
+              fi
+              ;;
+            2)
+              {
+                echo "Found by the monthly link check. Some may only be down for now, or refusing automated visits, so open each one before changing the list."
+                echo
+                cat links.md
+              } > body.md
+              if [ -n "$issue" ]; then
+                gh issue edit "$issue" --body-file body.md
+              else
+                gh issue create --title "$TITLE" --body-file body.md
+              fi
+              ;;
+            *)
+              echo "The link checker itself failed (exit code $EXIT_CODE)."
+              exit 1
+              ;;
+          esac
