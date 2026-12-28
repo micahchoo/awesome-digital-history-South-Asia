@@ -37,8 +37,8 @@ jobs:
           EXIT_CODE: ${{ steps.lychee.outputs.exit_code }}
           TITLE: Broken links in the list
         run: |
-          issue=$(gh issue list --state open --author 'app/github-actions' --limit 100 \
-            --json number,title --jq "[.[] | select(.title == \"$TITLE\")][0].number // empty")
+          issue=$(gh api "repos/$GH_REPO/issues?state=open&creator=github-actions%5Bbot%5D&per_page=100" \
+            --jq "[.[] | select(.title == \"$TITLE\")][0].number // empty")
 
           case "$EXIT_CODE" in
             0)
