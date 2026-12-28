@@ -183,6 +183,7 @@ Sources:
 * [CSSSC Archive](https://www.cssscal.org/archive.php) - Centre for Studies in Social Sciences, Calcutta's digitized Bengali periodicals, early printed books, popular prints and photographs of Calcutta.
 * [Public Library of India (Internet Archive)](https://archive.org/details/digitallibraryindia) - Public Resource's collection of hundreds of thousands of scanned books from and about India, including much of the old Digital Library of India.
 * [Library of Congress - Indian Elections Web Archive](https://www.loc.gov/collections/indian-elections-web-archive/about-this-collection/) - Websites of parties, candidates and government bodies captured during Indian general elections.
+* [Kamat's Potpourri](https://www.kamat.com/) - A family-run website, dating from the 1990s, of K. L. Kamat's photographs and Jyotsna Kamat's writing on Indian history, crafts and everyday life.
 * [USA Library of Congress - India](https://www.loc.gov/search/?q=india&fa=access-restricted%3Afalse&st=list&c=150)
 
 ---
@@ -214,6 +215,7 @@ Sources:
 * [Afghanistan Heritage (French Ministry of Culture)](https://archeologie.culture.gouv.fr/afghanistan/en) - Bilingual online feature on French archaeological research in Afghanistan since 1922 (DAFA), with maps, a timeline and media on Bamiyan, Balkh, Hadda and Jam.
 * [At-Risk Afghanistan Web Archive (ARAWA)](https://archive-it.org/collections/17329) - A UC Berkeley project launched in August 2021 preserving Afghan websites at risk of Taliban erasure, including government sites, media outlets, educational institutions, and social activist content in Dari, Pashto, and English.
 * [Library of Congress Afghanistan Web Archive](https://www.loc.gov/collections/afghanistan-web-archive/about-this-collection/) - A Library of Congress web archive of Afghan government websites, NGOs, universities, and banking institutions captured from 2009-2010, preserving a snapshot of Afghanistan's digital institutional presence.
+* [Richard Strand's Nuristan Site](https://nuristan.info/) - A linguist's own site, online since 1997, publishing his fieldwork on the languages and peoples of Nuristan and neighbouring regions since 1967.
 * [USA Library of Congress - Afghanistan](https://www.loc.gov/search/?q=afghanistan&fa=access-restricted%3Afalse&st=list&c=150)
 
 ---
@@ -227,6 +229,7 @@ Sources:
 * [Coral Stone Mosques of Maldives](https://coralstonemosques.com/) - A digital documentation project on the distinctive coral stone mosques found across the Maldivian archipelago, recording the endangered architectural heritage of historic mosques built from coral stone, lacquerwork, and carved wood.
 * [The Lacquer Crafts of the Maldives (Google Arts & Culture)](https://artsandculture.google.com/story/gQVBgCJNbGfvJw) - An online exhibition documenting Maldivian lacquer work (liyelaa jehun) by the Department of Heritage and UNESCO's ICHCAP, with photographs, video, and documentation of this endangered traditional craft.
 * [Library of Congress Maldives Government Web Archive](https://www.loc.gov/collections/maldives-government-web-archive/about-this-collection/) - An ongoing web archive (since 2021) preserving Maldives government websites in Dhivehi and English, motivated by the climate change threat to the island nation's physical and digital records.
+* [Maldives Royal Family: Majid's Pages](https://web.archive.org/web/20021130151809/http://www.maldivesroyalfamily.com:80/) - November 2002 capture of a personal site on Maldivian history, society and royal families, no longer online.
 * [USA Library of Congress - Maldives](https://www.loc.gov/search/?q=maldives&fa=access-restricted%3Afalse&st=list&c=150)
 
 
@@ -247,6 +250,7 @@ Sources:
 * [Memory Map Sri Lanka](https://memorymap.lk/) - An archive of 320 village histories and life stories from three Sri Lankan districts, memorializing experiences of violence and conflict through community-collected narratives across ethnic lines during and after the civil war.
 * [Sri Lankan Tamil Palm-Leaf Manuscripts (EAP1260)](https://eap.bl.uk/project/EAP1260) - A British Library Endangered Archives project cataloguing and digitizing 300-500 Tamil and Sanskrit palm-leaf manuscripts from Sri Lanka's Northern and Eastern provinces, endangered by displacement and decades of armed conflict.
 * [Digitising Malay Writing in Sri Lanka (EAP609)](https://eap.bl.uk/project/EAP609) - A British Library project surveying and digitizing Malay-language manuscripts and printed books in Sri Lanka, documenting the little-known Sri Lankan Malay Muslim community's literary heritage in a critically endangered language.
+* [Lakdiva](https://lakdiva.org.lk/) - Kavan Ratnatunga's hand-built site of Sri Lankan coins, banknotes, stamps, maps and rare books on Ceylon.
 * [USA Library of Congress - Sri Lanka](https://www.loc.gov/search/?fa=location:sri+lanka%7Caccess-restricted:false)
 
 
@@ -276,8 +280,10 @@ Sources:
 ## History of the Digital in South Asia
 
 * [A Personal History of the Internet in Myanmar](https://jsis.washington.edu/news/personal-history-internet-myanmar/) - A 2016 interview with engineer Ko Ye Tun Aung on Myanmar's early internet: late-1990s email services, cybercafes, early blogs, censorship and the post-2013 mobile boom.
+* [Afghan PenLog (2006)](https://afghanpenlog-en.blogspot.com/) - Group blog of the Afghan Association of Blog Writers, with a list of Afghan blogs and posts from 2006 to 2015.
 * [Afghanistan Online (1997)](https://web.archive.org/web/19981205135051/http://www.afghan-web.com:80/) - Abdullah Qazi's afghan-web.com, relaunched on its own domain in May 1997 and still running.
 * [alt.language.urdu.poetry - Usenet (1994)](https://groups.google.com/g/alt.language.urdu.poetry) - Newsgroup for Urdu poetry started in May 1994 by Syed Zafar Kazmi, written mostly in Roman transliteration.
+* [Ambedkar.org (2001)](https://web.archive.org/web/20010107192300/http://ambedkar.org:80/) - January 2001 capture of an early Dalit website that carried essays on caste and Dalit women.
 * [Asia Internet History Projects](https://sites.google.com/site/internethistoryasia/) - Kilnam Chon's project publishing decade-by-decade histories of the internet across Asia, including South Asian countries.
 * [Avro Keyboard (2003)](https://www.omicronlab.com/avro-keyboard.html) - Free Unicode Bangla typing software released by OmicronLab on 26 March 2003.
 * [Baraha (1998)](https://web.archive.org/web/20031231035909/http://www.baraha.com:80/) - Phonetic Kannada and Indian-language typing software by Sheshadrivasu Chandrasekharan, distributed as freeware from 1998 to 2010.
@@ -287,17 +293,22 @@ Sources:
 * [BOL forums 1999](https://web.archive.org/web/20010503200538/http://www.bol-online.com/discus/)
 * [Bytes for All (1999)](https://web.archive.org/web/20000815204336/http://www.bytesforall.org:80/) - South Asian network of ICT practitioners and activists founded in July 1999 to discuss technology for social development.
 * [Chapati Mystery - South Asian academic blog (2004)](https://chapatimystery.com/) - One of the earliest South Asian academic blogs, founded by historian Manan Ahmed, covering histories and cultures of Hindustan and bridging academic South Asian history with commentary on the War on Terror.
+* [Chowk.com (1997)](https://web.archive.org/web/19981212023742/http://www.chowk.com:80/) - Writing and debate site for Indians and Pakistanis, launched on the 50th anniversary of independence and offline since the 2010s; December 1998 capture.
 * [Citizen Archivists of South Asian Oral Cultures (Global Voices)](https://globalvoices.org/2025/11/21/how-citizen-archivists-in-south-asia-confront-the-online-marginalization-of-oral-cultures-and-languages/) - Documentation of how citizen archivists in India and Pakistan are recording endangered oral culture videos — from Tulu agricultural folk songs to Torwali minority traditions — and uploading them to Wikimedia Commons to confront the online marginalization of oral languages.
+* [Computer Locale Requirements for Afghanistan (2003)](https://www.evertype.com/standards/af/) - UNDP-commissioned report and keyboard layouts for Pashto, Dari and Uzbek, written when no major software supported them.
 * [Dawn.com (1996)](https://web.archive.org/web/19971210110221/http://dawn.com:80/) - Early web edition of Pakistan's English daily, online since 1996; earliest archived capture.
 * [DesiPundit (2005)](https://web.archive.org/web/20060101015132/http://www.desipundit.com:80/) - Indian group filter blog founded by Patrix that linked to notable posts across the Indian blogosphere.
 * [Digital AlterNatives with a Cause? - CIS India (2011)](https://cis-india.org/digital-natives) - Centre for Internet and Society and Hivos research programme and four-book series on young people, technology and social change.
 * [Don't Block the Blog - Pakistan (2006)](https://web.archive.org/web/20060407210523/http://help-pakistan.com:80/main/dont-block-the-blog/) - Campaign launched in March 2006 by Awab Alvi and Omer Alvie against Pakistan's blanket block of Blogspot, which was lifted that May.
+* [E-Pao - Manipur (1999)](https://web.archive.org/web/20010124060000/http://e-pao.net:80/) - Manipuri news and culture site launched on 31 December 1999 and still running; January 2001 capture.
 * [Found in Translation: Urdu on the Web (2004)](https://www.ajsoftpk.com/naseem_amjad/urdu/history.html) - Spider magazine article tracing Urdu online from a 1994 newsgroup through Urdu fonts, Urdu98 and InPage GIFs.
 * [Free Tibet- 1996](https://web.archive.org/web/19970326222701/http://www.freetibet.org/info.htm)
 * [Groundviews - Sri Lanka's first citizen journalism platform (2006)](https://groundviews.org/) - Founded in 2006 by Sanjana Hattotuwa as Sri Lanka's first citizen journalism website, providing alternative perspectives during and after the civil war when mainstream media faced restrictions, and winner of multiple international press freedom awards.
 * [Gyandoot (2000)](https://web.archive.org/web/20020119133247/http://gyandoot.nic.in:80/) - Rural intranet of village-run information kiosks in Dhar district, Madhya Pradesh, commissioned in January 2000.
+* [Hazara.net (1998)](https://web.archive.org/web/19991104075725/http://hazara.net:80/) - Started in September 1998 in response to the massacre of Hazaras in Mazar-e-Sharif, and still running; November 1999 capture.
 * [High Peaks Pure Earth - Tibetan digital voices (2007)](https://highpeakspureearth.com/) - A blog founded in 2007 translating Tibetan-language blog posts, poems, and social media from inside Tibet into English, documenting how Tibetans use the internet for cultural expression under heavy censorship and surveillance.
 * [Himal Southasian Online (1997)](https://web.archive.org/web/19980205075455/http://www.himalmag.com:80/) - Reportedly the first Nepali magazine on its own web domain; earliest archived capture.
+* [History of ICT in Sri Lanka](https://www.ict-history.lk/) - Interviews, videos and documents in English, Sinhala and Tamil from people who built the country's computing and internet since the 1960s, gathered by the LK Domain Registry.
 * [Hole in the Wall - Kalkaji (1999)](https://web.archive.org/web/20010402033357/http://www.hole-in-the-wall.com:80/) - Sugata Mitra's NIIT experiment placing a freely usable computer in a wall facing a Delhi slum.
 * [How fiber came to Cox Bazaar, Bangladesh](http://www.surfacing.in/?place=coxs-bazar-bangladesh)
 * [IndiaWorld (1995)](https://web.archive.org/web/19970409053153/http://www.indiaworld.co.in:80/) - Rajesh Jain's portal (Samachar, Khel, Khoj, Bawarchi), launched in 1995 and bought by Satyam Infoway (Sify) for US$115 million in 1999.
@@ -313,20 +324,27 @@ Sources:
 * [Mumbai Help (2005)](https://mumbaihelp.blogspot.com/2005/07/) - Citizen blog that posted helplines and updates during the July 2005 Mumbai floods, revived for the 2006 train bombings and the 2008 attacks.
 * [Myanmar Internet Project](https://www.myanmarinternet.info/) - Tracks Myanmar's post-2021 "digital coup": regional internet shutdowns, platform use and digital resistance.
 * [Nagaland Post](https://web.archive.org/web/20060712024447/http://nagalandpost.com/regional.asp)
+* [Nagaland@faithweb.com (2002)](http://nagaland.faithweb.com/) - A homemade site on Naga history, tribes and festivals, still online on its original free host.
 * [Nau Do Gyarah - first Hindi blog (2003)](https://web.archive.org/web/20040202214040/http://9211.blogspot.com:80/) - Alok Kumar's blog, started on 21 April 2003 and the first recorded Hindi blog; he coined "chittha" as the Hindi word for blog.
 * [Nepal Wireless Networking Project (2002)](https://web.archive.org/web/20041215064438/http://www.nepalwireless.net:80/) - Mahabir Pun's Wi-Fi network linking Nangi and other remote Myagdi villages to the internet.
 * [NepalNews.com - Nepal's first online news portal (1999)](https://web.archive.org/web/19991013034149/http://nepalnews.com:80/) - Mercantile Communications' news portal, widely described as Nepal's first online news portal.
 * [Netchakra - Chronology of the Internet in India](https://netchakra.net/chronology/) - Chronology of the internet in India from ERNET (1986) onward, published by the Digital Empowerment Foundation and NIXI.
+* [Online Media in Nepal: Short History](https://medium.com/onlinemedia-nepal/online-media-in-nepal-short-history-e5358ba8a2a6) - Part of a series of posts on how Nepali news went online, with companion pieces on Rajpal J. Singh's email digest and the Kathmandu Post.
+* [Pakistan News Service FAQ (1991-1997)](https://www.faqs.org/faqs/pakistan/news-service-faq/) - Usenet FAQ for a volunteer BITNET news list that began on 14 August 1991, with a dated timeline of its growth to IRC bots and FTP archives.
 * [Pakistan's Internet Timeline - Pakzilla (2007)](https://www.pakzilla.com/2007/11/16/pakistans-internet-timeline/) - A comprehensive timeline documenting Pakistan's internet history from the 786 BBS in 1988 and first email node at Karachi University in 1992 through early ISPs, cybercafes, and pioneering websites.
 * [Pakistaniat blog - 2006](https://web.archive.org/web/20061027215013/http://pakistaniat.com/2006/06/12/picture-of-the-day-imagining-pakistan/)
 * [PakPassion Forum (2005)](https://web.archive.org/web/20050207030703/http://www.pakpassion.net:80/) - Pakistani cricket fan site whose forum launched in February 2005.
 * [RAWA.org (1997)](https://web.archive.org/web/19981111190755/http://rawa.org:80/) - The Revolutionary Association of the Women of Afghanistan's website, online since 1997, documenting Taliban abuses against women; earliest archived capture.
 * [rec.music.indian.misc - Usenet (1992)](https://groups.google.com/g/rec.music.indian.misc) - One of the earliest online communities dedicated to Indian music, this Usenet newsgroup was created on 1 January 1992 by Sridhar Venkataraman for discussing folk, fusion, and non-classical Indian music, with archives preserved on Google Groups.
 * [Rediff On The NeT (1996)](https://web.archive.org/web/19980610075034/http://www.rediff.com:80/) - Mumbai-based portal launched in 1996, one of India's early web portals; earliest archived capture.
+* [reg.burma and BurmaNet News archive - Myanmar (1993-2001)](https://www.burmalibrary.org/reg.burma/) - Month-by-month archive of the online conference that carried most Burma activism and exile news in the 1990s, including the BurmaNet News.
 * [Rezwan's blogs from 2003 - Bangladesh](https://web.archive.org/web/20050112192335/http://rezwanul.blogspot.com/2003_04_01_rezwanul_archive.html)
+* [Sajha.com - Nepali diaspora forum (2002)](https://web.archive.org/web/20020402080817/http://www.sajha.com:80/) - April 2002 capture of the Boston-based site whose Kurakani boards became a meeting place for Nepalis abroad.
+* [SAWNET - South Asian Women's Network](https://web.archive.org/web/20000815060913/http://www.umiacs.umd.edu:80/users/sawweb/sawnet/) - August 2000 capture of the website of a women-only email list for South Asian women.
 * [Secular Maldives - 2007](https://secularmaldives.blogspot.com/search?updated-min=2007-01-01T00%3A00%3A00%2B05%3A00&updated-max=2008-01-01T00%3A00%3A00%2B05%3A00&max-results=9)
 * [Sepia Mutiny (2004)](https://web.archive.org/web/20050109154023/http://www.sepiamutiny.com:80/) - South Asian American group blog started in August 2004 that closed in April 2012.
 * [Simputer (2001)](https://web.archive.org/web/20020127050313/http://www.simputer.org:80/) - Low-cost Linux handheld designed by the Simputer Trust (IISc and Encore Software) for shared rural use in Indian languages.
+* [SLNet and the Lanka Academic Network - Sri Lanka (1991)](https://web.archive.org/web/19961220233057/http://lacnet.org:80/) - December 1996 capture of the volunteer network that grew out of an expatriate mailing list and ran an early email link to Sri Lanka.
 * [soc.culture.bangladesh - Usenet (1991)](https://groups.google.com/g/soc.culture.bangladesh) - Usenet newsgroup for discussion about Bangladesh, with archived threads on Google Groups.
 * [soc.culture.indian - Usenet](https://groups.google.com/g/soc.culture.indian) - Long-running Usenet newsgroup for the Indian diaspora, with archived discussions on Google Groups.
 * [soc.culture.nepal - Usenet (1991)](https://groups.google.com/g/soc.culture.nepal) - Usenet newsgroup for discussion of people and things in and from Nepal.
@@ -335,10 +353,14 @@ Sources:
 * [Someone one found remnants of the very early internet in India](https://twitter.com/prstb/status/1550060972693495808?t=ZaqfPvA2MdUBmgOQMBCyAA&s=19)
 * [Somewherein Blog - First Bangla blog platform (2005)](https://www.somewhereinblog.net/) - Bangladesh's first and most popular Bangla-language community blogging platform, launched on 16 December 2005 (Victory Day), which catalyzed an explosion of Bangla-language writing online and became central to the 2013 Shahbag movement.
 * [South Asia Citizens Web (1996)](https://web.archive.org/web/20031124221909/http://www.sacw.net:80/) - Harsh Kapoor's site archiving dissent on communalism, secularism and rights across South Asia since 1996.
+* [South Asia Quake Help (2005)](https://quakehelp.blogspot.com/) - Volunteer blog coordinating aid information after the October 2005 Kashmir earthquake, started by members of the tsunami relief blog.
+* [Tamil Discussion at webmasters@tamil.net (1997)](https://infitt.org/tscii/archives/maillist.html) - Mailing list archive in which volunteers across several countries argued out TSCII, a shared character encoding for Tamil.
 * [Teeth Maestro - Pakistani blogger (2005)](https://web.archive.org/web/20070706105617/http://www.teeth.com.pk/blog/) - Awab Alvi's blog, which co-launched the Don't Block the Blog campaign and posted protest updates during the 2007 emergency.
 * [The Hindu Online - India's first newspaper website (1995)](https://web.archive.org/web/19981205040203/http://www.the-hindu.com:80/) - Widely cited as the first Indian newspaper online (1995); earliest archived capture.
 * [The Irrawaddy online (2000)](https://web.archive.org/web/20000818233750/http://irrawaddy.org:80/) - Early website of the exile Burmese news magazine, blocked inside Myanmar until 2011.
+* [The Nepal Digest - email newsletter (1993)](https://groups.google.com/g/soc.culture.nepal/c/gGurvR1QyuI) - An October 1993 issue of the emailed digest run from Northern Illinois University by Nepalis abroad, preserved on Usenet.
 * [Tibetan support for the new Panchen Lama forces China to make plans to set up a rival candidate - 1997](https://web.archive.org/web/19970220121717/http://tibet.com/release.htm)
+* [Trikone (1998)](https://web.archive.org/web/19981212033604/http://www.trikone.org:80/) - December 1998 capture of the website of a South Asian LGBTQ group in the San Francisco Bay Area.
 * [Tsunami Help Blog (2004)](https://tsunamihelp.blogspot.com/) - Volunteer clearinghouse for relief information started by Mumbai bloggers after the December 2004 Indian Ocean tsunami.
 * [United We Blog! - Nepal (2004)](https://blog.com.np/2005/02/) - Blog by journalists Dinesh Wagle and Ujjwal Acharya that reported from Kathmandu under censorship after the February 2005 royal coup.
 * [Virtual Bangladesh - first website about Bangladesh (1993)](https://web.archive.org/web/19981212022020/http://virtualbangladesh.com:80/) - Zunaid Kazi's site, which describes itself as the first comprehensive website on Bangladesh (1993).
