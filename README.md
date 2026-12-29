@@ -137,16 +137,16 @@ Sources:
 
 ### India
 
-* [QAMRA](https://qamra.in/1462-2/) - The Queer Archive for Memory Reflection and Activism is a multimedia archival project which aims to chronicle and preserve the stories of communities marginalized on the basis of gender and sexuality in India.
+* [QAMRA](https://qamra.in/archive) - The Queer Archive for Memory Reflection and Activism is a multimedia archival project which aims to chronicle and preserve the stories of communities marginalized on the basis of gender and sexuality in India.
 * [Kosh](http://kosh.tattle.co.in/) - A searchable archive of multi-media content relevant to misinformation and social media in India, surfacing data collected by Tattle as well as that opened by other researchers.
 * [Things We Make](https://ruralindiaonline.org/en/stories/categories/things-we-make/) - Handicrafts from different parts of India and their stories.
 * [Pad.ma](https://pad.ma/grid/title) - Short for Public Access Digital Media Archive, is an online archive of densely text-annotated video material, primarily footage and not finished films.
 * [Netaji Papers](http://www.netajipapers.gov.in/) - The declassified files relating to Netaji Subhas Chandra Bose.
-* [Abhilekh Patal](https://www.abhilekh-patal.in/jspui/simple-search?location=123456789%2F1&query=&rpp=20&sort_by=dc.date.accessioned_dt&order=desc) - A full-featured web-portal to access the National Archives of India's reference media and its digitized collections through the internet.
+* [Abhilekh Patal](https://www.abhilekh-patal.in/) - A full-featured web-portal to access the National Archives of India's reference media and its digitized collections through the internet.
 * [Economic and Political Weekly - 1966 - Present](https://www.epw.in/journal/epw-archive) 
 * [Economic Weekly - now epw - 1949-1965](https://www.epw.in/journal/ew-archive) -  Publication of economics, politics, sociology, culture, the environment, and other disciplines.
 * [Archives at NCBS](http://catalogue.archives.ncbs.res.in/repositories/resources) - The Archives at NCBS is a public collecting center for the history of science in contemporary India. The Archives are free and open to the public.
-* [Godrej Archives](https://archives.godrej.com/our-collection) - A repository of records from 100+ years of Godrej's history.
+* [Godrej Archives](https://archives.godrejenterprises.com/our-collection) - A repository of records from 100+ years of Godrej's history.
 * [Sarmaya](https://sarmaya.in/?s=&id=8932) - A digital museum of Indian art and heritage with curated collections spanning textiles, maps, photographs, coins, and manuscripts.
 * [Living Lightly](https://livinglightly.in/) - The first curated exhibition on pastoralism in India, covering the land, lives and livelihoods of Indian pastoralists. It captures their remarkable history of mobility, the ecosystems that nurture their life-worlds, their culture, science, art, politics, spiritual moorings, the economics and challenges of herding.
 * [INDIAN MEMORY PROJECT](https://www.indianmemoryproject.com/) - The Indian Memory Project provides materials on individuals and families to offer a micro-perspective on macrohistorical change.
@@ -158,13 +158,13 @@ Sources:
 * [Amrita Bazar Patrika (Calcutta, 1870-1949)](https://eap.bl.uk/collection/EAP262-1-1) - English-language newspaper hosted by Endangered Archives Project.
 * [Jugantar Patrika (Calcutta, 1937-1980)](https://eap.bl.uk/collection/EAP262-1-2) - Bengali-language newspaper hosted by Endangered Archives Project.
 * [Collections from India - EAP](http://eap.bl.uk/search?f%5B0%5D=places%3AIndia%2C%20Asia&f%5B1%5D=type%3ACollection) - The Endangered Archives Programme (EAP) seeks to preserve cultural heritage and make it available to as wide an audience as possible.
-* [https://www.bl.uk/early-indian-printed-books](https://www.bl.uk/early-indian-printed-books) - Collection of cookery books, almanacs, erotica.
+* [British Library - Early Indian Printed Books](https://web.archive.org/web/20230614151021/https://www.bl.uk/early-indian-printed-books/) - Collection of cookery books, almanacs, erotica.
 * [community cookbooks from across India](https://communitycookbooks.wixsite.com/website) - Community Cookbooks.
 * [https://oralhistorynarmada.in/](https://oralhistorynarmada.in/) - On Narmada Bachao Andolan.
 * [Prasar Bharati Central Archives](https://www.youtube.com/@DDARCHIVES)
 * [Explore India's Constitutional Origins](https://www.constitutionofindia.net)
 * [SPARROW - Sound & Picture Archives for Research on Women](https://www.sparrowonline.org/) - A Mumbai women's archive founded in 1988, collecting oral histories, photographs, print material and films on women's lives, with online virtual archives.
-* [Archives of Indian Labour](https://indianlabourarchives.org/) - A digital labour archive at the V.V. Giri National Labour Institute, with trade-union records, labour commission reports and workers' oral histories.
+* [Archives of Indian Labour](https://web.archive.org/web/20191213235741/https://indianlabourarchives.org/) - A digital labour archive at the V.V. Giri National Labour Institute, with trade-union records, labour commission reports and workers' oral histories.
 * [Muktabodha Digital Library](https://muktabodha.org/digital-library/) - Open-access digital library of Sanskrit manuscripts and e-texts, mainly from Shaiva and Tantric traditions.
 * [Rekhta](https://www.rekhta.org/) - A large free digital library of Urdu books and poetry, readable in Urdu, Devanagari and Roman scripts.
 * [Dalit Camera](https://www.youtube.com/@DalitCameraAmbedkar) - Grassroots video channel, founded in 2011, documenting Dalit, Adivasi and Bahujan life and anti-caste politics.
@@ -206,7 +206,7 @@ Sources:
 * [Afghan Media Resource Center Collection](https://archive.org/details/afghanmediaresourcecenter) - The largest audiovisual collection on Afghanistan (1987-2012) on the Internet Archive, containing 94,652 photographs and slides, 1,175 hours of video, and 356 hours of audio produced by Afghan "fighter-reporters" trained to document the Soviet-Afghan War.
 * [Afghanistan Digital Library](http://afghanistandl.nyu.edu/no_javascript.html) - The immediate objective of the Afghanistan Digital Library is to retrieve and restore the first sixty years of Afghanistan's published cultural heritage.
 * [Archnet - Aga Khan Historic Cities Programme in Afghanistan](https://www.archnet.org/collections/1763) - Images, videos and reports on the Aga Khan Trust for Culture's restoration work in Kabul and Herat, including Bagh-e Babur.
-* [Archives for the Study of Afghanistan](https://hazine.info/archives-and-libraries-for-the-study-of-afghanistan-ebtikar/) - This is a list of physical and digital archives or scholars of Afghanistan.
+* [Archives for the Study of Afghanistan](https://web.archive.org/web/20241007115701/https://hazine.info/archives-and-libraries-for-the-study-of-afghanistan-ebtikar/) - This is a list of physical and digital archives or scholars of Afghanistan.
 * [Dari and Pashto Books - Arthur Paul Collection](https://digitalcommons.unomaha.edu/daripashtobooks/) - Selected digitized literary materials in Dari and Pashto from the Arthur Paul Afghanistan Collection at the University of Nebraska Omaha, including publications from the Literary Society of Kabul containing scientific, literary, and historical articles.
 * [Digitized Afghanistan Materials in English from the Arthur Paul Afghanistan Collection](https://digitalcommons.unl.edu/afghanenglish/) - The UNO Criss Library holds the Arthur Paul Afghanistan Collection, one of the largest collections of Afghan primary and secondary materials outside of the country. It contains over 20,000 titles in more than 20 languages, including Dari, Pashto, and English.
 * [FID4SA-Repository - Afghanistan](https://fid4sa-repository.ub.uni-heidelberg.de/view/laender/L13/) - FID4SA-Repository is the full-text server of the Specialized Information Service South Asia – FID4SA and is provided by Heidelberg University Library.
@@ -239,7 +239,7 @@ Sources:
 
 * [Chelvanayakam Papers](https://collections.digital.utsc.utoronto.ca/islandora/object/tamil:sjvc) - Digitized papers of Tamil political leader S. J. V. Chelvanayakam and the Federal Party, with bilingual Tamil-English description.
 * [Collections from Sri Lanka - EAP](https://eap.bl.uk/search?f%5B0%5D=places%3ASri+Lanka%2C+Asia&f%5B1%5D=type%3ACollection) - Endangered Archives Programme projects digitizing Sri Lankan manuscripts and records, including Tamil palm-leaf and Malay manuscripts.
-* [Digital Museum of Memory and Coexistence](https://momac.lk) - A digital museum by the International Centre for Ethnic Studies archiving art projects and narratives documenting Sri Lanka's recovery from decades of civil conflict, including post-war experiences of women in northern Sri Lanka.
+* [Digital Museum of Memory and Coexistence](https://web.archive.org/web/20241205040807/https://momac.lk/) - A digital museum by the International Centre for Ethnic Studies archiving art projects and narratives documenting Sri Lanka's recovery from decades of civil conflict, including post-war experiences of women in northern Sri Lanka.
 * [Dissidents and Activists in Sri Lanka](https://www.aisls.org/digitization/dissidents-and-activists/) - An open-access digital collection by AISLS, Princeton, and University of Edinburgh documenting Sri Lankan radical activists, covering trade union struggles, plantation worker rights, statelessness of Malaiyaha Tamils, and left-wing perspectives on the ethnic conflict.
 * [FID4SA-Repository](https://fid4sa-repository.ub.uni-heidelberg.de/view/laender/L17/) - The full-text server of the Specialized Information Service South Asia – FID4SA, provided by Heidelberg University Library.
 * [John Rylands Pali Manuscripts](https://www.digitalcollections.manchester.ac.uk/collections/pali) - Digitized Pali and Sinhala palm-leaf manuscripts from Sri Lanka in the University of Manchester Library.
@@ -317,7 +317,7 @@ Sources:
 * [Kashmir's Internet Siege - JKCCS (2020)](https://web.archive.org/web/20201014162835/https://jkccs.net/report-kashmirs-internet-siege/) - Jammu Kashmir Coalition of Civil Society report on the effects of the shutdown and 2G limit in Jammu and Kashmir from August 2019.
 * [Kottu - Sri Lanka (2005)](https://web.archive.org/web/20060209032500/http://www.kottu.org:80/) - Sri Lankan blog aggregator set up by Indi Samarajiva and Mahangu Weerasinghe.
 * [Kuensel online (1999)](https://web.archive.org/web/19991128070510/http://www.kuensel.com.bt:80/) - Bhutan's national newspaper went online in 1999, the year the country introduced internet and television.
-* [Letters to the Internet](https://www.dearinternet.in/letterstotheinternet)
+* [Letters to the Internet](https://web.archive.org/web/20230303113514/https://www.dearinternet.in/letterstotheinternet)
 * [Manzoor's Homepage for Bangladeshis - 1995 - 1999](https://web.archive.org/web/19961230115637/http://www.bangladesh.net/)
 * [Minivan News - Maldives (2004)](https://minivannewsarchive.com/) - Archive of the Maldives' independent English-language online news service, renamed Maldives Independent in 2015.
 * [MINORITY- the aliens in own homeland & mirror of the past century](https://web.archive.org/web/20010202150100/http://www.meghbarta.net/2000/january/lminority.html)
@@ -328,7 +328,7 @@ Sources:
 * [Nau Do Gyarah - first Hindi blog (2003)](https://web.archive.org/web/20040202214040/http://9211.blogspot.com:80/) - Alok Kumar's blog, started on 21 April 2003 and the first recorded Hindi blog; he coined "chittha" as the Hindi word for blog.
 * [Nepal Wireless Networking Project (2002)](https://web.archive.org/web/20041215064438/http://www.nepalwireless.net:80/) - Mahabir Pun's Wi-Fi network linking Nangi and other remote Myagdi villages to the internet.
 * [NepalNews.com - Nepal's first online news portal (1999)](https://web.archive.org/web/19991013034149/http://nepalnews.com:80/) - Mercantile Communications' news portal, widely described as Nepal's first online news portal.
-* [Netchakra - Chronology of the Internet in India](https://netchakra.net/chronology/) - Chronology of the internet in India from ERNET (1986) onward, published by the Digital Empowerment Foundation and NIXI.
+* [Netchakra - Chronology of the Internet in India](https://www.defindia.org/wp-content/uploads/2025/08/Net-Chakra_Full-1-1.pdf) - Year-by-year chronology of the internet in India from ERNET (1986) onward, published as a free booklet by the Digital Empowerment Foundation.
 * [Online Media in Nepal: Short History](https://medium.com/onlinemedia-nepal/online-media-in-nepal-short-history-e5358ba8a2a6) - Part of a series of posts on how Nepali news went online, with companion pieces on Rajpal J. Singh's email digest and the Kathmandu Post.
 * [Pakistan News Service FAQ (1991-1997)](https://www.faqs.org/faqs/pakistan/news-service-faq/) - Usenet FAQ for a volunteer BITNET news list that began on 14 August 1991, with a dated timeline of its growth to IRC bots and FTP archives.
 * [Pakistan's Internet Timeline - Pakzilla (2007)](https://www.pakzilla.com/2007/11/16/pakistans-internet-timeline/) - A comprehensive timeline documenting Pakistan's internet history from the 786 BBS in 1988 and first email node at Karachi University in 1992 through early ISPs, cybercafes, and pioneering websites.
